@@ -24,4 +24,6 @@ app.use('/rke143', rke143Router);
 // Render + lokaal
 const PORT = process.env.PORT || 3000;
 
-app.list
+app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}.`);
+});
